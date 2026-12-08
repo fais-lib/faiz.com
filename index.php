@@ -6,8 +6,6 @@
     <title>Document</title>
 </head>
 <body>
-    <main>
-        <p>Halo selamat datang di website kami</p>
-    </main>
+    
 </body>
 </html>
